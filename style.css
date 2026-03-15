@@ -1,0 +1,83 @@
+/* --- GENERAL STYLES --- */
+body {
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin:0;
+    background:linear-gradient(135deg,#667eea,#764ba2);
+    color:#333;
+    transition: all 0.3s;
+}
+
+nav {
+    background:#222;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:10px 20px;
+}
+
+nav h2 { margin:0; }
+nav a { color:white; margin-left:15px; text-decoration:none; font-weight:500; }
+nav a.active { text-decoration:underline; }
+
+.container {
+    width:80%;
+    max-width:700px;
+    margin:auto;
+    margin-top:30px;
+    background:white;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+    transition: all 0.3s;
+}
+
+button, .mainBtn, .themeBtn {
+    padding:10px 15px;
+    border:none;
+    border-radius:6px;
+    background:#667eea;
+    color:white;
+    cursor:pointer;
+    margin:5px 0 5px 5px;
+    transition: all 0.2s;
+}
+
+button:hover, .mainBtn:hover, .themeBtn:hover { opacity:0.9; }
+
+/* --- SHOUTBOX --- */
+.controls { margin-top:15px; }
+#messageInput, #searchInput { padding:10px; border-radius:6px; border:1px solid #ccc; font-size:14px; width:60%; margin-right:5px; }
+.messageGrid { margin-top:20px; display:grid; gap:10px; }
+.messageCard { background:#f4f4f4; padding:12px; border-radius:8px; display:flex; justify-content:space-between; align-items:center; transition:transform 0.2s, background 0.3s; }
+.messageCard:hover { transform:scale(1.03); }
+.actions span { margin-left:10px; cursor:pointer; }
+.avatar { margin-right:8px; font-size:20px; }
+
+/* --- FEATURES --- */
+.tipSection button { background:#ff7b54; }
+#tipText { margin-top:8px; font-weight:bold; font-size:14px; color:#333; }
+.topMessages ul { list-style:none; padding:0; }
+.topMessages li { background:#e8f0fe; padding:10px; margin-bottom:8px; border-radius:8px; font-size:14px; }
+.topMessages li.highlight { background:#ffeb3b; animation:pulse 1s infinite; }
+@keyframes pulse { 0%{transform:scale(1);} 50%{transform:scale(1.05);} 100%{transform:scale(1);} }
+
+/* --- CHECKLIST --- */
+#checklistContainer { margin-top:15px; list-style:none; padding:0; }
+#checklistContainer li { padding:10px; border-bottom:1px solid #ddd; display:flex; justify-content:space-between; align-items:center; }
+#checklistContainer li:hover { background:#f0f0f0; }
+
+/* --- THEMES --- */
+body.dark { background:#121212; color:white; }
+body.dark .container { background:#1f1f1f; }
+body.dark .messageCard { background:#333; color:white; }
+
+body.pastel { background:linear-gradient(135deg,#ffdde1,#ee9ca7); }
+body.pastel .container { background:#fff6f9; }
+
+body.gradient { background:linear-gradient(135deg,#f6d365,#fda085); }
+body.gradient .container { background:#fff8f0; }
+
+body.night { background:#0f2027; color:white; }
+body.night .container { background:#1c1c1c; }
+body.night .messageCard { background:#333; color:white; }
